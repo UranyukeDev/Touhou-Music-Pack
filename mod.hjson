@@ -1,0 +1,8 @@
+name: "touhou-2hu-pack"
+displayName: "Mindustry Touhou Pack"
+description: "Replaces existing OST with Touhou orchestral/ambient music that fit well in the game."
+author: "Nyuke"
+minGameVersion: "140"
+version: "1.0"
+hideBrowser: false
+hidden: true

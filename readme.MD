@@ -1,0 +1,1 @@
+Mindustry mod that replaces original OST with Touhou orchestral/synthwave/ambient tracks that fit well in the game.
